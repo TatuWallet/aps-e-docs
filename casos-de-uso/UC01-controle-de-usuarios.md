@@ -26,8 +26,9 @@ informado ainda não cadastrado
 
 **Fluxos alternativos**:
 
-4. a. E-mail em formato inválido → sistema exibe erro e retorna ao passo 2 
-4. b. E-mail já cadastrado → sistema exibe aviso de duplicidade e retorna ao passo 2
+4a. E-mail em formato inválido → sistema exibe erro e retorna ao passo 2 
+
+4b. E-mail já cadastrado → sistema exibe aviso de duplicidade e retorna ao passo 2
 
 **Pós-condições**:
 Usuário registrado no banco de dados e apto a ter carteiras vinculadas
