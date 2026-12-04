@@ -1,0 +1,10 @@
+Para uma melhor visualização e organização, o diagrama de sequências do TatuWallet foi dividido em 2 subdiagramas, são eles:
+
+1- Diagrama de Sequência: Criar Carteira - Representa, em ordem cronológica, as etapas realizadas durante a criação de uma 
+carteira. Mostra a comunicação entre o cliente, o controller, o service, o repositório, o gerador de carteira e o mapper.
+Também apresenta os caminhos de sucesso e de erro, incluindo a geração e a devolução da frase mnemônica (mnemonic)
+ao usuário.
+
+2- Diagrama de Sequência: Transferir ETH - Demonstra o fluxo de uma transferência de Ethereum (ETH), desde a solicitação
+do cliente até o processamento da operação. Apresenta as validações do endereço de destino e da chave privada, o envio da 
+transação pela integração Web3j e a persistência do resultado. Também representa os possíveis cenários de sucesso e falha.
