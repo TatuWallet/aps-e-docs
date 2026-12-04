@@ -1,0 +1,15 @@
+Para uma melhor visualização e organização, o diagrama de classes do TatuWallet foi dividido em 3 subdiagramas, são eles:
+
+1- Diagrama de Classes: Modelo de Domínio - Apresenta as principais entidades do sistema, seus atributos e
+os relacionamentos entre elas. Representa a estrutura dos dados e os elementos centrais do negócio, 
+como usuários, carteiras, criptomoedas, saldos e transações.
+
+2- Diagrama de Classes: Arquitetura e Camadas - Mostra como o sistema está organizado internamente, 
+separando suas principais camadas: Controllers, Services, Repositories, Mappers, entidades e
+infraestrutura.Também apresenta as dependências entre esses componentes, ajudando a entender como as 
+diferentes partes do sistema se comunicam.
+
+3- Diagrama de Classes: DTOs, Mappers e Infraestrutura - Apresenta as classes responsáveis pela
+transferência e transformação de dados, além dos componentes de infraestrutura e configuração. Inclui os
+DTOs de requisição e resposta, os Mappers, as integrações com Blockchain e Cache, e as classes 
+relacionadas ao tratamento de exceções.
